@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ulfa Universe - Belanja Mudah, Harga Terbaik!</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+<div class="toast-container" id="toastContainer"></div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-ulfa">
+    <div class="container-fluid px-lg-5">
+        
+        <!-- KIRI: Logo -->
+        <a class="navbar-brand" href="index.html">
+            <img src="logo.jpg" alt="Logo" class="logo-img"> Ulfa Universe
+        </a>
+
+        <!-- TENGAH-KANAN (Mobile): Ikon Cart & Hamburger Menu -->
+        <div class="d-flex align-items-center gap-3 d-lg-none">
+            <a href="cart.html" class="position-relative text-white" style="font-size: 1.2rem;">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-badge">1</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- TENGAH & KANAN (Desktop) -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+            
+            <!-- BAGIAN TENGAH: Search & Menu Links -->
+            <div class="d-flex flex-column flex-lg-row align-items-center mx-auto gap-3 gap-lg-4">
+                
+                <!-- Search Bar -->
+                <div class="nav-search">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" placeholder="Cari Produk, Kategori, at">
+                </div>
+
+                <!-- Menu Links -->
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link active" href="index.html"><i class="fas fa-home me-1"></i>Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="produk.html"><i class="fas fa-store me-1"></i>Produk</a></li>
+                    <li class="nav-item"><a class="nav-link" href="kategori.html"><i class="fas fa-th-large me-1"></i>Kategori</a></li>
+                    <li class="nav-item"><a class="nav-link" href="helpcenter.html"><i class="fas fa-headset me-1"></i>Help Center</a></li>
+                    <li class="nav-item"><a class="nav-link" href="profile.html"><i class="fas fa-chalkboard-teacher me-1"></i>Profile</a></li>
+                </ul>
+            </div>
+
+            <!-- BAGIAN KANAN: Cart & Login (Hanya muncul di Desktop) -->
+            <div class="d-none d-lg-flex align-items-center gap-3">
+                <a href="keranjang.html" class="nav-link position-relative"><i class="fas fa-shopping-cart"></i><span class="cart-badge" id="cartBadge">0</span></a>
+                <a href="login.html" class="btn-login-nav" id="loginBtn"><i class="fas fa-user me-1"></i>Login</a>
+            </div>
+
+        </div>
+    </div>
+</nav>
+
+<!-- HERO BANNER -->
+<section class="hero-banner">
+    <div class="container">
+        <!-- FIX UTAMA: Tambah class g-0 untuk hilangkan jarak bawaan bootstrap -->
+        <div class="row align-items-center g-0">
+            
+            <!-- Kiri: Teks -->
+            <div class="col-lg-7">
+                <div class="hero-content">
+                    <div class="hero-badge"><i class="fas fa-star me-1"></i> Promo Spesial 2026</div>
+                    <h1 class="hero-title">Belanja Mudah,<br><span>Harga Terbaik!</span></h1>
+                    <p class="hero-desc">Temukan berbagai produk berkualitas dengan harga terbaik untuk Anda.</p>
+                    <div class="d-flex gap-3 flex-wrap mt-4">
+                        <a href="produk.html" class="btn-primary-ulfa"><i class="fas fa-shopping-bag"></i> Belanja Sekarang</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kanan: Gambar Banner -->
+            <!-- FIX UTAMA: Hapus padding col-5, dan ubah class gambar agar CSS bisa atur posisinya rapat -->
+            <div class="col-lg-5 d-none d-lg-block p-0">
+                <div class="hero-img-wrap">
+                    <img src="banner.png" alt="Banner Ulfa Universe" class="hero-banner-img">
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- KATEGORI POPULER -->
+<section class="container py-5">
+    <div class="d-flex justify-content-between align-items-end mb-4 fade-up">
+        <div>
+            <h2 class="section-title mb-1">Kategori Populer</h2>
+            <p class="section-subtitle mb-0">Pilih kategori favorit Anda</p>
+        </div>
+        <a href="kategori.html" class="link-see-all">Lihat Semua <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="row g-3 fade-up">
+        <div class="col-6 col-md-4 col-lg"><a href="kategori.html" style="text-decoration:none;"><div class="cat-card"><div class="cat-icon"><i class="fas fa-tshirt"></i></div><h6>Fashion</h6></div></a></div>
+        <div class="col-6 col-md-4 col-lg"><a href="kategori.html" style="text-decoration:none;"><div class="cat-card"><div class="cat-icon"><i class="fas fa-laptop"></i></div><h6>Elektronik</h6></div></a></div>
+        <div class="col-6 col-md-4 col-lg"><a href="kategori.html" style="text-decoration:none;"><div class="cat-card"><div class="cat-icon"><i class="fas fa-utensils"></i></div><h6>Makanan & Minuman</h6></div></a></div>
+        <div class="col-6 col-md-4 col-lg"><a href="kategori.html" style="text-decoration:none;"><div class="cat-card"><div class="cat-icon"><i class="fas fa-spray-can-sparkles"></i></div><h6>Makeup</h6></div></a></div>
+        <div class="col-6 col-md-4 col-lg"><a href="kategori.html" style="text-decoration:none;"><div class="cat-card"><div class="cat-icon"><i class="fas fa-futbol"></i></div><h6>Olahraga</h6></div></a></div>
+    </div>
+</section>
+
+<!-- PRODUK TERLARIS -->
+<section class="container py-5">
+    <div class="d-flex justify-content-between align-items-end mb-4 fade-up">
+        <div>
+            <h2 class="section-title mb-1">Produk Terlaris</h2>
+            <p class="section-subtitle mb-0">Produk paling diminati pelanggan kami</p>
+        </div>
+        <a href="produk.html" class="link-see-all">Lihat Semua <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="row g-4" id="homeBestSellers"></div>
+</section>
+
+<!-- HELP CENTER -->
+<section class="container py-5">
+    <div class="d-flex justify-content-between align-items-end mb-4 fade-up">
+        <div>
+            <h2 class="section-title mb-1">Help Center</h2>
+            <p class="section-subtitle mb-0">Kami siap membantu Anda kapan saja</p>
+        </div>
+        <a href="helpcenter.html" class="link-see-all">Baca Selengkapnya <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="row g-4 fade-up">
+        <div class="col-6 col-lg-3"><a href="helpcenter.html"><div class="help-card"><div class="help-icon"><i class="fas fa-book-open"></i></div><h6>Panduan<br>Belanja</h6></a></div></div>
+        <div class="col-6 col-lg-3"><a href="helpcenter.html"><div class="help-card"><div class="help-icon"><i class="fas fa-credit-card"></i></div><h6>Metode<br>Pembayaran</h6></a></div></div>
+        <div class="col-6 col-lg-3"><a href="helpcenter.html"><div class="help-card"><div class="help-icon"><i class="fas fa-truck"></i></div><h6>Pengiriman<br>& Tracking</h6></a></div></div>
+        <div class="col-6 col-lg-3"><a href="helpcenter.html"><div class="help-card"><div class="help-icon"><i class="fas fa-undo-alt"></i></div><h6>Refund &<br>Pengembalian</h6></a></div></div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer-ulfa">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="footer-brand"><img src="logo.jpg" alt="Logo" class="logo-img-footer"> Ulfa Universe</div>
+                <p class="footer-desc">Kami adalah platform e-commerce yang menyediakan berbagai produk berkualitas dengan harga terbaik untuk Anda.</p>
+                <div class="footer-social"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-tiktok"></i></a><a href="#"><i class="fab fa-youtube"></i></a></div>
+            </div>
+            <div class="col-lg-2 col-md-6"><h5>Informasi</h5><a href="#" class="footer-link">Tentang Kami</a><a href="#" class="footer-link">Karir</a><a href="#" class="footer-link">Blog</a><a href="#" class="footer-link">Syarat & Ketentuan</a><a href="#" class="footer-link">Kebijakan Privasi</a></div>
+            <div class="col-lg-2 col-md-6"><h5>Bantuan</h5><a href="helpcenter.html" class="footer-link">Help Center</a><a href="helpcenter.html" class="footer-link">Panduan Belanja</a><a href="helpcenter.html" class="footer-link">Pengiriman</a><a href="helpcenter.html" class="footer-link">Refund</a><a href="helpcenter.html" class="footer-link">Hubungi Kami</a></div>
+            <div class="col-lg-4 col-md-6"><h5>Kontak Kami</h5><div class="footer-contact"><i class="fas fa-phone"></i><span>085178734939</span></div><div class="footer-contact"><i class="fas fa-envelope"></i><span>Ulfauniverse@gmail.com</span></div><div class="footer-contact"><i class="fas fa-map-marker-alt"></i><span>Jl. Imam Bonjol No. 21, Kisaran, Indonesia</span></div></div>
+        </div>
+        <div class="footer-bottom">&copy; 2026 Ulfa Universe. All Rights Reserved.</div>
+    </div>
+</footer>
+
+<button class="btn-back-top" id="btnBackTop" onclick="window.scrollTo({top:0,behavior:'smooth'});"><i class="fas fa-chevron-up"></i></button>
+<a href="https://wa.me/6285178734939" target="_blank" class="btn-wa-float" title="Chat via WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        var bestSellers = products.filter(function(p) { return p.badge === 'Best Seller' || p.id <= 4; }).slice(0, 4);
+        document.getElementById('homeBestSellers').innerHTML = bestSellers.map(function(p) { return createProductCard(p); }).join('');
+        
+        // Optional: Search input listener (Jika ada input search di hero)
+        var heroSearchInput = document.getElementById('heroSearchInput');
+        if(heroSearchInput) {
+            heroSearchInput.addEventListener('keydown', function(e) { if (e.key === 'Enter') heroSearch(); });
+        }
+    });
+</script>
+</body>
+</html>
